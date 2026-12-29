@@ -86,3 +86,8 @@
   width: 12px;
   height: 12px;
 }
+
+:root[data-theme="dark"] .stories,
+:root[data-theme="dark"] .stories__list {
+  background: transparent;
+}

@@ -222,3 +222,30 @@
     font-size: 9px;
   }
 }
+
+:root[data-theme="dark"] .popular-places__card,
+:root[data-theme="dark"] .popular-places__view-all,
+:root[data-theme="dark"] .popular-places__favorite,
+:root[data-theme="dark"] .popular-places__price,
+:root[data-theme="dark"] .nearby-places__panel,
+:root[data-theme="dark"] .nearby-places__view-all {
+  background: var(--surface);
+  color: var(--text);
+}
+
+:root[data-theme="dark"] .popular-places__name,
+:root[data-theme="dark"] .popular-places__meta,
+:root[data-theme="dark"] .popular-places__meta-item,
+:root[data-theme="dark"] .popular-places__category {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .popular-places__category {
+  color: var(--text-muted);
+}
+
+:root[data-theme="dark"] .popular-places__view-all img,
+:root[data-theme="dark"] .popular-places__favorite img,
+:root[data-theme="dark"] .popular-places__meta-item img {
+  filter: brightness(0) invert(1);
+}
