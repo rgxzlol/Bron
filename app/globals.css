@@ -2,7 +2,40 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #000000;
+  --foreground: #111111;
+  --surface: #f4f5f7;
+  --surface-strong: #ffffff;
+  --surface-soft: #f8fafc;
+  --text: #111111;
+  --text-muted: rgb(17 17 17 / 55%);
+  --text-subtle: rgb(17 17 17 / 38%);
+  --border: rgb(17 17 17 / 8%);
+  --border-strong: rgb(17 17 17 / 14%);
+  --shadow: rgb(22 37 53 / 12%);
+  --primary: #0a6af7;
+  --primary-soft: #eef4ff;
+}
+
+:root[data-theme="dark"] {
+  --background: #1c1a1d;
+  --foreground: #ffffff;
+  --surface: #3c3b40;
+  --surface-strong: #1c1a1d;
+  --surface-soft: #3c3b40;
+  --text: #ffffff;
+  --text-muted: #ffffff;
+  --text-subtle: #ffffff;
+  --border: #3c3b40;
+  --border-strong: #3c3b40;
+  --shadow: rgb(0 0 0 / 38%);
+  --primary: #0a6af7;
+  --primary-soft: #3c3b40;
+  color-scheme: dark;
+}
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
 }
 
 @theme inline {
@@ -38,4 +71,339 @@ button {
   font-weight: 800;
   font-size: 36px;
   line-height: 135%;
+}
+
+body,
+.navbar,
+.navbar__menu_link,
+.navbar__location_trigger,
+.navbar__lang_trigger,
+.navbar__theme,
+.navbar__notification,
+.navbar__profile,
+.navbar__location_menu,
+.navbar__lang_menu,
+.favorites-page__search,
+.popular-places__card,
+.popular-places__view-all,
+.popular-places__favorite,
+.popular-places__price,
+.nearby-places__card,
+.nearby-places__favorite,
+.categories,
+.category-card,
+.stories,
+.story-card,
+.bookings-tabs,
+.bookings-notice,
+.booking-card,
+.booking-card__button--outline,
+.booking-card__menu,
+.booking-card__details,
+.booking-card__addons,
+.booking-card__addon,
+.booking-modal,
+.chat-layout,
+.chat-sidebar,
+.chat-main,
+.chat-header,
+.chat-input,
+.chat-list__item.is-active,
+.chat-list__dots,
+.chat-header__action:last-child,
+.chat-input__attach,
+.chat-input__emoji,
+.chat-context-menu,
+.chat-message__booking,
+.chat-message__bubble:not(.is-outgoing),
+.map-explorer,
+.map-explorer__loading,
+.map-explorer__error,
+.map-search,
+.map-search__field,
+.map-search__results,
+.map-search__reset,
+.map-search__clear,
+.map-search__option,
+.map-search__option-icon {
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.profile-hero,
+.profile-card,
+.profile-actions__logout,
+.profile-modal,
+.profile-theme-control,
+.profile-language-control,
+.profile-modal input {
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+:root[data-theme="dark"] body {
+  background: var(--background);
+  color: var(--text);
+}
+
+:root[data-theme="dark"] .popular-places,
+:root[data-theme="dark"] .nearby-places,
+:root[data-theme="dark"] .favorites-page,
+:root[data-theme="dark"] .bookings-page,
+:root[data-theme="dark"] .chat-page,
+:root[data-theme="dark"] .map-page {
+  background: var(--background);
+}
+
+:root[data-theme="dark"] .navbar,
+:root[data-theme="dark"] .chat-layout,
+:root[data-theme="dark"] .chat-sidebar,
+:root[data-theme="dark"] .bookings-tabs,
+:root[data-theme="dark"] .booking-card,
+:root[data-theme="dark"] .category-card,
+:root[data-theme="dark"] .stories,
+:root[data-theme="dark"] .popular-places__card,
+:root[data-theme="dark"] .popular-places__view-all,
+:root[data-theme="dark"] .popular-places__favorite,
+:root[data-theme="dark"] .popular-places__price,
+:root[data-theme="dark"] .favorites-page__search,
+:root[data-theme="dark"] .nearby-places__card,
+:root[data-theme="dark"] .nearby-places__favorite,
+:root[data-theme="dark"] .map-explorer,
+:root[data-theme="dark"] .map-search__reset,
+:root[data-theme="dark"] .chat-input__attach,
+:root[data-theme="dark"] .chat-input__emoji,
+:root[data-theme="dark"] .chat-header__action:last-child {
+  background: var(--surface);
+  color: var(--text);
+}
+
+:root[data-theme="dark"] .navbar__menu_link,
+:root[data-theme="dark"] .navbar__location_trigger,
+:root[data-theme="dark"] .navbar__lang_trigger,
+:root[data-theme="dark"] .navbar__theme,
+:root[data-theme="dark"] .navbar__notification,
+:root[data-theme="dark"] .navbar__profile,
+:root[data-theme="dark"] .navbar__location_menu,
+:root[data-theme="dark"] .navbar__lang_menu,
+:root[data-theme="dark"] .bookings-notice,
+:root[data-theme="dark"] .booking-card__button--outline,
+:root[data-theme="dark"] .booking-card__menu,
+:root[data-theme="dark"] .booking-card__addon,
+:root[data-theme="dark"] .booking-card__details,
+:root[data-theme="dark"] .booking-modal,
+:root[data-theme="dark"] .chat-main,
+:root[data-theme="dark"] .chat-header,
+:root[data-theme="dark"] .chat-input,
+:root[data-theme="dark"] .chat-list__item.is-active,
+:root[data-theme="dark"] .chat-list__dots,
+:root[data-theme="dark"] .chat-context-menu,
+:root[data-theme="dark"] .chat-message__booking,
+:root[data-theme="dark"] .map-explorer__loading,
+:root[data-theme="dark"] .map-explorer__error,
+:root[data-theme="dark"] .map-search,
+:root[data-theme="dark"] .map-search__field,
+:root[data-theme="dark"] .map-search__results,
+:root[data-theme="dark"] .map-search__option-icon {
+  background: var(--surface-strong);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+:root[data-theme="dark"] .navbar__brand,
+:root[data-theme="dark"] .navbar__menu_link,
+:root[data-theme="dark"] .navbar__location_trigger,
+:root[data-theme="dark"] .navbar__lang_trigger,
+:root[data-theme="dark"] .favorites-page__title,
+:root[data-theme="dark"] .favorites-page__search input,
+:root[data-theme="dark"] .popular-places__title,
+:root[data-theme="dark"] .popular-places__card,
+:root[data-theme="dark"] .nearby-places__name,
+:root[data-theme="dark"] .booking-card,
+:root[data-theme="dark"] .booking-card__button--outline,
+:root[data-theme="dark"] .booking-modal,
+:root[data-theme="dark"] .chat-list__item,
+:root[data-theme="dark"] .chat-search input,
+:root[data-theme="dark"] .chat-header,
+:root[data-theme="dark"] .chat-header__action,
+:root[data-theme="dark"] .chat-input input,
+:root[data-theme="dark"] .chat-context-menu button,
+:root[data-theme="dark"] .map-search,
+:root[data-theme="dark"] .map-search__field input,
+:root[data-theme="dark"] .map-search__option-text strong,
+:root[data-theme="dark"] .map-search__reset,
+:root[data-theme="dark"] .map-search__clear {
+  color: var(--text);
+}
+
+:root[data-theme="dark"] .chat-list__preview,
+:root[data-theme="dark"] .chat-list__meta,
+:root[data-theme="dark"] .chat-header__subtitle,
+:root[data-theme="dark"] .chat-message__time,
+:root[data-theme="dark"] .chat-message__booking-meta,
+:root[data-theme="dark"] .chat-input input::placeholder,
+:root[data-theme="dark"] .chat-search input::placeholder,
+:root[data-theme="dark"] .favorites-page__search input::placeholder,
+:root[data-theme="dark"] .popular-places__category,
+:root[data-theme="dark"] .map-search__subtitle,
+:root[data-theme="dark"] .map-search__field input::placeholder,
+:root[data-theme="dark"] .map-search__option-text small {
+  color: var(--text-muted);
+}
+
+:root[data-theme="dark"] .chat-message__bubble:not(.is-outgoing) {
+  background: var(--surface);
+  color: var(--text);
+}
+
+:root[data-theme="dark"] .chat-list__item:hover,
+:root[data-theme="dark"] .chat-context-menu button:hover,
+:root[data-theme="dark"] .navbar__location_option:hover,
+:root[data-theme="dark"] .navbar__lang_option:hover,
+:root[data-theme="dark"] .map-search__option:hover,
+:root[data-theme="dark"] .map-search__option.is-active {
+  background: var(--surface);
+}
+
+:root[data-theme="dark"] .navbar__location_option[aria-pressed="true"],
+:root[data-theme="dark"] .navbar__lang_option[aria-pressed="true"] {
+  background: var(--primary-soft);
+  color: var(--text);
+}
+
+:root[data-theme="dark"] .navbar__menu_link[aria-current="page"] {
+  background: #ffffff;
+  color: #000000;
+  box-shadow: none;
+}
+
+:root[data-theme="dark"] .navbar__profile[aria-current="page"] {
+  background: #ffffff;
+}
+
+:root[data-theme="dark"] .booking-card__details,
+:root[data-theme="dark"] .booking-card__addon,
+:root[data-theme="dark"] .chat-header,
+:root[data-theme="dark"] .chat-input,
+:root[data-theme="dark"] .chat-sidebar,
+:root[data-theme="dark"] .navbar,
+:root[data-theme="dark"] .map-search,
+:root[data-theme="dark"] .map-search__field,
+:root[data-theme="dark"] .map-search__results {
+  border-color: var(--border);
+}
+
+:root[data-theme="dark"] button:focus-visible,
+:root[data-theme="dark"] a:focus-visible,
+:root[data-theme="dark"] input:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+:root[data-theme="dark"] button:disabled,
+:root[data-theme="dark"] [aria-disabled="true"] {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.navbar__location_menu,
+.navbar__lang_menu,
+.chat-list,
+.chat-messages,
+.map-search__results,
+.nearby-places__list,
+.stories__list,
+.bookings-empty,
+.booking-card__menu {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+}
+
+.navbar__location_menu::-webkit-scrollbar,
+.navbar__lang_menu::-webkit-scrollbar,
+.chat-list::-webkit-scrollbar,
+.chat-messages::-webkit-scrollbar,
+.map-search__results::-webkit-scrollbar,
+.nearby-places__list::-webkit-scrollbar,
+.stories__list::-webkit-scrollbar,
+.bookings-empty::-webkit-scrollbar,
+.booking-card__menu::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.navbar__location_menu:active,
+.navbar__lang_menu:active,
+.chat-list:active,
+.chat-messages:active,
+.map-search__results:active,
+.nearby-places__list:active,
+.stories__list:active,
+.bookings-empty:active,
+.booking-card__menu:active {
+  cursor: grabbing;
+  user-select: none;
+}
+
+:root[data-theme="dark"] .navbar__menu_link img,
+:root[data-theme="dark"] .navbar__location_trigger img,
+:root[data-theme="dark"] .navbar__lang_trigger img,
+:root[data-theme="dark"] .navbar__theme img,
+:root[data-theme="dark"] .navbar__notification img,
+:root[data-theme="dark"] .navbar__profile img {
+  filter: brightness(0) invert(1);
+}
+
+:root[data-theme="dark"] .navbar__menu_link[aria-current="page"] img {
+  filter: brightness(0);
+}
+
+:root[data-theme="dark"] .navbar__profile[aria-current="page"] img {
+  filter: brightness(0);
+}
+
+:root[data-theme="dark"] .map-explorer .mapboxgl-ctrl-group {
+  background: var(--surface-strong);
+  border-color: var(--border);
+  box-shadow: 0 4px 18px var(--shadow);
+}
+
+:root[data-theme="dark"] .map-explorer .mapboxgl-ctrl-group button {
+  color: var(--text);
+  border-color: var(--border);
+}
+
+:root[data-theme="dark"] .booking-card__rating-row,
+:root[data-theme="dark"] .booking-card__meta,
+:root[data-theme="dark"] .booking-card__addon small,
+:root[data-theme="dark"] .booking-card__details-panel dt,
+:root[data-theme="dark"] .booking-card__price span,
+:root[data-theme="dark"] .bookings-tabs button,
+:root[data-theme="dark"] .chat-date,
+:root[data-theme="dark"] .chat-message__time,
+:root[data-theme="dark"] .chat-list__preview,
+:root[data-theme="dark"] .popular-places__category,
+:root[data-theme="dark"] .popular-places__meta,
+:root[data-theme="dark"] .nearby-places__category,
+:root[data-theme="dark"] .category-card,
+:root[data-theme="dark"] .story-card,
+:root[data-theme="dark"] .favorites-page__title,
+:root[data-theme="dark"] .map-search__title,
+:root[data-theme="dark"] .map-search__option-text strong,
+:root[data-theme="dark"] .map-search__option-text small {
+  color: var(--text-muted);
+}
+
+:root[data-theme="dark"] .booking-card__details,
+:root[data-theme="dark"] .booking-card__details-panel,
+:root[data-theme="dark"] .booking-card__notice,
+:root[data-theme="dark"] .bookings-notice,
+:root[data-theme="dark"] .chat-message__booking-copy,
+:root[data-theme="dark"] .map-search__results,
+:root[data-theme="dark"] .map-search__field,
+:root[data-theme="dark"] .map-search__reset,
+:root[data-theme="dark"] .map-search__option-icon {
+  background: var(--surface-strong);
+  color: var(--text);
+  border-color: var(--border);
 }

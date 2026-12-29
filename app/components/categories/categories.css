@@ -169,6 +169,40 @@
   cursor: pointer;
 }
 
+:root[data-theme="dark"] .categories__card,
+:root[data-theme="dark"] .categories__view-all,
+:root[data-theme="dark"] .categories__search {
+  background: var(--surface);
+  color: var(--text);
+}
+
+:root[data-theme="dark"] .categories,
+:root[data-theme="dark"] .categories__grid,
+:root[data-theme="dark"] .categories__last-column {
+  background: transparent;
+}
+
+:root[data-theme="dark"] .categories__title,
+:root[data-theme="dark"] .categories__input {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .categories__view-all-arrow,
+:root[data-theme="dark"] .categories__view-all-arrow::after {
+  color: #ffffff;
+  border-color: #ffffff;
+  background: #ffffff;
+}
+
+:root[data-theme="dark"] .categories__input::placeholder {
+  color: var(--text-muted);
+}
+
+:root[data-theme="dark"] .categories__search-icon,
+:root[data-theme="dark"] .categories__filter-icon {
+  filter: brightness(0) invert(1);
+}
+
 @media (max-width: 520px) {
   .categories__search {
     height: 64px;

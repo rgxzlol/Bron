@@ -32,6 +32,10 @@
   height: 100%;
 }
 
+:root[data-theme="dark"] .map-explorer__canvas.mapboxgl-map {
+  filter: brightness(0.82) saturate(0.75) hue-rotate(180deg) invert(0.88);
+}
+
 .map-explorer__canvas .mapboxgl-canvas {
   outline: none;
 }
